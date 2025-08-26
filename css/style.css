@@ -1,0 +1,22 @@
+body {
+  background-color: beige;
+}
+h1,
+h2,
+h3,
+p,
+li {
+  color: crimson;
+}
+ul,
+ul li {
+  text-align: center;
+  list-style: none;
+}
+h3 {
+  font-size: medium;
+  font-weight: normal;
+}
+p a:visited,
+li a:visited {color: forestgreen;
+}
